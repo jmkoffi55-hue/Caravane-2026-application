@@ -1,0 +1,20 @@
+CARAVANE D’IMPLANTATION 2026 – APPLICATION INSTALLABLE
+
+Fichiers : index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png
+
+INSTALLATION (une seule fois)
+1. Créez un dépôt GitHub (par exemple « caravane-2026 ») et déposez ces 5 fichiers à la racine.
+2. Settings > Pages > Source : branche main, dossier / (root). Enregistrez.
+3. Ouvrez l’adresse fournie (https://VOTRE-NOM.github.io/caravane-2026/) avec Chrome sur le téléphone.
+4. Menu ⋮ > « Installer l’application » (ou « Ajouter à l’écran d’accueil »).
+   L’application fonctionne ensuite sans connexion.
+
+CONFIDENTIALITÉ
+Les noms des membres ne sont PAS dans ces fichiers (le site GitHub est public).
+Dans l’application, onglet Frères > « Importer des membres », choisissez vos fichiers membres_*.json :
+les noms restent uniquement sur votre téléphone.
+
+REPRENDRE LES DONNÉES DE LA VERSION EN LIGNE
+Version en ligne : onglet Rapport > « Copier la sauvegarde », envoyez le texte sur WhatsApp à vous-même.
+Application installée : onglet Rapport > collez le texte > « Restaurer ».
+(Les photos et le logo ne sont pas inclus : ajoutez-les de nouveau.)

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Caravane d’implantation 2026 – Suivi</title>
+<meta name="claude:search" content="Application de suivi de la caravane d’implantation 2026 de la Zone Spirituelle d’Attiékoi (CMCI). On y suit les activités (chaîne de prière, veillée, évangélisation, implantations), les résultats d’évangélisation, les dons et dépenses, puis on génère un rapport à partager sur WhatsApp. Liste numérotée des frères, temps de prière de chacun, Prière seul ou en groupe avec heures de début et de fin. Rapport professionnel exportable en PDF avec logo, sommaire, tableaux et photos, liste préchargée des frères de trois assemblées, bilans par frère, par assemblée et pour la zone, bilan par sous-centre et sauvegarde des données. Interface claire en bleu ciel et doré.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#DDEBF7">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#F5F9FD;--card:#fff;--tx:#2B3440;--mu:#6B7A8A;--pr:#3F7CAC;--band:#DDEBF7;--gold:#D8B25A;--ok:#3E9E6E;--bd:#D5E3F0;--in:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1B2530;--card:#243140;--tx:#E6EDF4;--mu:#9FB0C0;--pr:#7DB4E0;--band:#2C3E52;--bd:#35485C;--in:#1B2530;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1B2530;--card:#243140;--tx:#E6EDF4;--mu:#9FB0C0;--pr:#7DB4E0;--band:#2C3E52;--bd:#35485C;--in:#1B2530;color-scheme:dark}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+header{background:var(--band);border-bottom:3px solid var(--gold);padding:12px 16px;text-align:center}
+header b{display:block;color:var(--pr);font-size:16px}header span{color:var(--mu);font-size:12.5px}
+main{padding:12px 12px 84px;max-width:720px;margin:0 auto}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--bd);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav button{flex:1;border:0;background:none;color:var(--mu);padding:9px 0;font-size:10px;font-family:inherit}
+.fr{display:flex;gap:6px;align-items:center;margin:7px 0}.fr>b{min-width:26px;color:var(--pr)}.fr input,.fr select{padding:8px;min-width:0}
+.plus{width:50px;height:50px;border-radius:50%;border:0;background:var(--pr);color:#fff;font-size:30px;line-height:1;position:fixed;right:16px;bottom:calc(72px + env(safe-area-inset-bottom,0px));box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px;margin-top:8px}.pg img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block}.pg.l{grid-template-columns:1fr 1fr}.pg.l img{aspect-ratio:4/3}.pb{position:relative}.pb .x{position:absolute;top:3px;right:3px;background:rgba(0,0,0,.55);color:#fff;border-radius:12px;padding:0 7px;font-size:13px}.pst{margin-bottom:12px}
+@media print{.pb,.pst{break-inside:avoid}}
+.ch{border:1px solid var(--bd);background:var(--band);color:var(--pr);border-radius:8px;padding:8px 10px;font:inherit;font-size:12.5px}
+nav button i{display:block;font-style:normal;font-size:19px}
+nav button.on{color:var(--pr);font-weight:700}
+.c{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin:0 0 10px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.k{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px;text-align:center}
+.k b{display:block;font-size:21px;color:var(--pr)}.k span{font-size:12px;color:var(--mu)}
+h2{font-size:15px;color:var(--pr);margin:4px 0 8px}
+h3{font-size:14.5px;margin:0}small,.m{color:var(--mu);font-size:12.5px}
+label{display:block;font-size:12.5px;color:var(--mu);margin:8px 0 2px}
+input,select,textarea{width:100%;box-sizing:border-box;border:1px solid var(--bd);background:var(--in);color:var(--tx);border-radius:8px;padding:9px;font:inherit}
+textarea{min-height:64px}
+.b{background:var(--pr);color:#fff;border:0;border-radius:10px;padding:11px 14px;font:inherit;font-weight:600;width:100%;margin-top:10px;text-align:center;text-decoration:none;display:block;box-sizing:border-box}
+.b.s{background:var(--band);color:var(--pr)}
+.bar{height:9px;background:var(--band);border-radius:6px;overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--gold)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ck{display:flex;align-items:center;gap:8px;margin:0;font-size:14px;color:var(--tx)}.ck input{width:auto}
+.x{border:0;background:none;color:var(--mu);font-size:18px;padding:2px 8px}
+.ok{border-left:4px solid var(--ok)}
+.t{display:flex;gap:6px}.t button{flex:1;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:9px;border-radius:8px;font:inherit}.t .on{background:var(--pr);color:#fff;border-color:var(--pr)}
+@media print{nav,header,.np,.b,.plus{display:none!important}body{background:#fff;color:#000}.c{border:0}}
+pre{white-space:pre-wrap;word-break:break-word;font:13px/1.5 inherit;font-family:inherit;margin:0}
+
+.doc{background:#fff;color:#1f2933;border-radius:12px;padding:18px;margin:0 0 10px;font-size:13.5px;line-height:1.5}
+.doc h1{font-size:21px;color:#3F7CAC;text-align:center;margin:18px 0 6px}
+.doc h2{font-size:15px;color:#3F7CAC;border-bottom:2px solid #D8B25A;padding-bottom:3px;margin:20px 0 8px}
+.doc h3{font-size:13.5px;color:#1f2933;margin:10px 0 4px}.doc p{margin:5px 0}.doc small{color:#5E6B78}
+.cv{text-align:center;padding:24px 0}.lg{max-height:110px;max-width:60%;margin:0 auto 14px;display:block}.o{color:#5E7A93;font-weight:600}.o2{font-size:16px;color:#B8932F;font-weight:700}
+.sm{text-align:left;display:inline-block;margin-top:24px}.sm div{margin:3px 0}
+.tb{width:100%;border-collapse:collapse;margin:6px 0;font-size:12.5px}.tb th{background:#3F7CAC;color:#fff;text-align:left;padding:5px 6px}.tb td{border:1px solid #D5E3F0;padding:5px 6px;vertical-align:top}.tb tr:nth-child(even) td{background:#EEF5FB}
+.kp{display:flex;gap:6px;margin:6px 0}.kp div{flex:1;background:#EEF5FB;border-radius:8px;padding:8px;text-align:center;font-size:12px}.kp b{display:block;font-size:18px;color:#3F7CAC}
+.sg{display:flex;justify-content:space-around;margin-top:30px;text-align:center}.sg div{width:44%}.sg i{display:block;border-top:1px solid #888;margin-top:50px;padding-top:4px;font-style:normal}
+@media print{@page{size:A4;margin:16mm 14mm 18mm;@bottom-center{content:"CMCI-CI · Zone Spirituelle d’Attiékoi · Rapport de la caravane d’implantation 2026 · Page " counter(page)}}main{padding:0!important;max-width:none!important}.doc{padding:0;border-radius:0}.cv{break-after:page;padding-top:60px}.doc h2{break-after:avoid}.tb tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><b>Caravane d’implantation 2026</b><span>Zone Spirituelle d’Attiékoi · CMCI</span></header>
+<main id="m"></main>
+<nav id="n"></nav>
+<script>
+const A=[
+['p7','Lun. 7 déc.','Prière : Quartier Général','p'],
+['p8','Mar. 8 déc.','Prière : Ahoué','p'],
+['p9','Mer. 9 déc.','Prière : 4 Croix','p'],
+['p10','Jeu. 10 déc.','Prière : Attiékoi village','p'],
+['v10','Jeu. 10 déc.','Veillée à Cité Bénie','v'],
+['p11','Ven. 11 déc.','Prière : Ahoué et Quartier Général','p'],
+['e11','Ven. 11 déc.','Évangélisation (coord. Kosset Élysée)','e'],
+['p12','Sam. 12 déc.','Prière : 4 Croix et Attiékoi village','p'],
+['e12','Sam. 12 déc.','Évangélisation (coord. Béatrice N’Guessan)','e'],
+['i13','Dim. 13 déc.','Implantation de Cité Bénie (adoration 10h-13h)','i'],
+['i20','Dim. 20 déc.','Implantation 2e assemblée d’Attiékoi village','i']];
+const B=[['ch','150 chaises',150],['pa','Pain pour la sainte cène',1],['bc','Bâches',2],['jc','Jus et eau (lots)',1]];
+const TABS=[['home','🏠','Accueil'],['prog','📋','Prog.'],['fr','👥','Frères'],['pr','🙏','Prière'],['ev','📖','Évang.'],['fin','💰','Fin.'],['rap','📄','Rapport']];
+const SC=['Quartier Général','Ahoué','4 Croix','Attiékoi village','Cité Bénie','Brofodoumé'];const so=()=>SC.map(c=>'<option>'+c+'</option>').join('');
+let S={tab:'home',act:{},ev:[],fin:[],bes:{},ft:'don',arm:'',fr:[],pr:{},nid:0,pdte:'',sel:{},hd:'',hf:'',du:'',pf:'',msg:''};
+try{Object.assign(S,JSON.parse(localStorage.getItem('car26')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('car26',JSON.stringify(S))}catch(e){}};
+const n=v=>+v||0,f=v=>n(v).toLocaleString('fr-FR')+' FCFA',N=v=>n(v).toLocaleString('fr-FR');
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const today=()=>new Date().toISOString().slice(0,10);
+const sum=(a,k)=>a.reduce((t,x)=>t+n(x[k]),0);
+const tot=()=>{const d=sum(S.fin.filter(x=>x.t=='don'),'m'),p=sum(S.fin.filter(x=>x.t=='dep'),'m');return{d,p,s:d-p}};
+const ev=()=>({tr:sum(S.ev,'tr'),tc:sum(S.ev,'tc'),de:sum(S.ev,'de')});
+const done=()=>A.filter(a=>(S.act[a[0]]||{}).done).length;
+let PH=[];
+const DB=new Promise(r=>{try{const q=indexedDB.open('car26p',1);q.onupgradeneeded=()=>q.result.createObjectStore('p',{keyPath:'id'});q.onsuccess=()=>r(q.result);q.onerror=()=>r(null)}catch(e){r(null)}});
+DB.then(db=>{if(!db)return;try{const q=db.transaction('p').objectStore('p').getAll();q.onsuccess=()=>{PH=q.result.sort((a,b)=>a.id-b.id);R()}}catch(e){}});
+const dbw=(op,o)=>DB.then(db=>{try{db&&db.transaction('p','readwrite').objectStore('p')[op](o)}catch(e){}});
+const shrink=f=>new Promise(r=>{const i=new Image(),u=URL.createObjectURL(f);i.onload=()=>{const k=Math.min(1,1000/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);r(c.toDataURL('image/jpeg',.7))};i.onerror=()=>r(null);i.src=u});
+window.ap=async(k,el)=>{for(const f of el.files){const d=await shrink(f);if(d){const o={id:Date.now()+Math.floor(Math.random()*1000),k,d};PH.push(o);dbw('put',o)}}el.value='';R()};
+window.dp=id=>{const key='ph'+id;if(S.arm!=key){S.arm=key;R();return}PH=PH.filter(x=>x.id!=id);dbw('delete',id);S.arm='';R()};
+const phs=(k,big)=>{const a=PH.filter(x=>x.k==k);return a.length?'<div class="pg'+(big?' l':'')+'">'+a.map(x=>'<div class="pb"><img src="'+x.d+'" alt="Photo">'+(big?'':'<button class="x" onclick="dp('+x.id+')">'+(S.arm=='ph'+x.id?'Suppr. ?':'✕')+'</button>')+'</div>').join('')+'</div>':''};
+window.im=async el=>{let add=0;const have=new Set(S.fr.map(x=>String(x.n).trim().toLowerCase()));for(const f of el.files){try{const a=JSON.parse(await f.text());for(const m of a){const nm=((m.nom||'')+' '+(m.pre||'')).trim(),k=nm.toLowerCase();if(!nm||have.has(k))continue;const s=String(m.asm||f.name).toLowerCase(),as=s.includes('qg')?SC[0]:s.includes('ahoue')?SC[1]:s.includes('croix')?SC[2]:SC[0];have.add(k);S.nid=n(S.nid)+1;S.fr.push({id:S.nid,n:nm,a:as});add++}}catch(e){}}el.value='';save();R();setTimeout(()=>{const e=document.getElementById('im');if(e)e.textContent=add+' frère(s) ajouté(s).'},50)};
+window.go=t=>{S.tab=t;S.arm='';save();R();scrollTo(0,0)};
+window.u=(id,k,v)=>{S.act[id]=S.act[id]||{};S.act[id][k]=v;save();if(k=='done')R()};
+window.bs=(id,v)=>{S.bes[id]=n(v);save()};
+window.ft=t=>{S.ft=t;save();R()};
+window.add=k=>{const g=i=>document.getElementById(i).value;
+ if(k=='ev'){S.ev.push({d:g('d'),eq:g('eq'),sc:g('sc'),l:g('l'),tr:n(g('tr')),tc:n(g('tc')),de:n(g('de'))})}
+ else{if(!n(g('mo')))return;S.fin.push({t:S.ft,sc:g('sc'),l:g('li')||(S.ft=='don'?'Don':'Dépense'),m:n(g('mo')),d:today()})}
+ save();R()};
+window.del=(k,i)=>{const key=k+i;if(S.arm!=key){S.arm=key;R();return}S[k].splice(i,1);S.arm='';save();R()};
+function rapport(){
+ const e=ev(),t=tot();
+ let r='*RAPPORT DE LA CARAVANE D’IMPLANTATION 2026*\nZone Spirituelle d’Attiékoi – CMCI\n\n*1. Activités* ('+done()+'/'+A.length+' réalisées)\n';
+ A.forEach(a=>{const x=S.act[a[0]]||{};r+=(x.done?'✅ ':'⏳ ')+a[1]+' – '+a[2]+(n(x.pres)?' : '+N(x.pres)+(a[3]=='p'?' frères ont prié':' participants'):'')+(x.resp?' (resp. '+x.resp+')':'')+(x.note?'\n    '+x.note:'')+(PH.some(p=>p.k==a[0])?'\n    📷 '+PH.filter(p=>p.k==a[0]).length+' photo(s), voir le rapport PDF':'')+'\n'});
+ r+='\n*2. Évangélisation*\n';
+ if(!S.ev.length)r+='Aucune sortie enregistrée.\n';
+ else{S.ev.forEach(x=>{r+='• '+x.d+' ('+x.eq+(x.l?', '+x.l:'')+') : '+N(x.tr)+' traités, '+N(x.tc)+' personnes touchées, '+N(x.de)+' décisions\n'});r+='Total : '+N(e.tr)+' traités distribués, '+N(e.tc)+' personnes touchées, '+N(e.de)+' âmes gagnées.\n'}
+ r+='\n*3. Besoins matériels*\n';
+ B.forEach(b=>{r+='• '+b[1]+' : '+N(S.bes[b[0]])+' / '+b[2]+'\n'});
+ r+='\n*4. Finances*\nDons reçus : '+f(t.d)+'\nDépenses : '+f(t.p)+'\nSolde : '+f(t.s)+'\n';
+ r+='\n*5. Bilan par sous-centre*\n';SC.forEach(c=>{const E=S.ev.filter(x=>x.sc==c),F=S.fin.filter(x=>x.sc==c&&x.t=='don');if(E.length||F.length)r+='• '+c+' : '+N(sum(E,'de'))+' âmes, '+N(sum(E,'tr'))+' traités, dons '+f(sum(F,'m'))+'\n'});
+ {const b=bil();r+='\n*6. Bilan de prière*\nZone : '+hm(b.z.m)+' au total, '+b.z.pr+'/'+b.z.nb+' frères ont prié\n\n_Par assemblée_\n';b.A.forEach(a=>{r+='• '+a.c+' : '+hm(a.m)+' ('+a.pr+'/'+a.nb+' frères)\n'});r+='\n_Par frère_\n';b.L.forEach((x,i)=>{r+=(i+1)+'. '+(x.n||'(sans nom)')+' ('+x.a+') : '+hm(x.m)+(x.j?' en '+x.j+' j':'')+'\n'})}
+ r+='\nFait le '+new Date().toLocaleDateString('fr-FR')+'\n*Pasteur Jean Marc*';
+ return r}
+window.bk=()=>{const t=JSON.stringify({act:S.act,ev:S.ev,fin:S.fin,bes:S.bes,fr:S.fr,pr:S.pr,nid:S.nid}),ta=document.getElementById('bt');ta.value=t;ta.select();let ok=0;try{navigator.clipboard.writeText(t);ok=1}catch(e){try{ok=document.execCommand('copy')}catch(x){}}document.getElementById('bm').textContent=ok?'Sauvegarde copiée. Collez-la dans une note ou un message WhatsApp à vous-même.':'Copiez le texte ci-dessus pour le conserver.'};
+window.rs=()=>{const m=document.getElementById('bm');try{const o=JSON.parse(document.getElementById('bt').value);if(!o||!o.act)throw 0;S.act=o.act;S.ev=o.ev||[];S.fin=o.fin||[];S.bes=o.bes||{};S.fr=o.fr||[];S.pr=o.pr||{};S.nid=o.nid||0;save();R()}catch(e){m.textContent='Texte de sauvegarde invalide.'}};
+window.af=()=>{S.nid=n(S.nid)+1;S.fr.push({id:S.nid,n:'',a:SC[0]});save();R();setTimeout(()=>{const x=document.querySelectorAll('.fn');if(x.length)x[x.length-1].focus()},60)};
+window.uf=(i,k,v)=>{S.fr[i][k]=v;save()};
+window.sv=(k,v)=>{S[k]=v;save()};
+window.cd=v=>{S.du=v;S.hd='';S.hf='';save();R()};
+window.sl=(id,c)=>{if(c)S.sel[id]=1;else delete S.sel[id];save();const e=document.getElementById('sc2');if(e)e.textContent=Object.keys(S.sel).length};
+window.sa=v=>{S.fr.filter(x=>!S.pf||x.a==S.pf).forEach(x=>{if(v)S.sel[x.id]=1;else delete S.sel[x.id]});save();R()};
+window.reg=()=>{const ok=new Set(S.fr.map(x=>x.id)),ids=Object.keys(S.sel).map(Number).filter(i=>ok.has(i));let m=n(S.du);if(S.hd&&S.hf){const a=S.hd.split(':').map(Number),b=S.hf.split(':').map(Number);m=b[0]*60+b[1]-a[0]*60-a[1];if(m<0)m+=1440}
+ if(!ids.length){S.msg='Cochez au moins un frère.';R();return}
+ if(m<=0){S.msg='Indiquez les heures de début et de fin, ou la durée.';R();return}
+ const d=S.pdte||today();S.pr[d]=S.pr[d]||{};ids.forEach(id=>{S.pr[d][id]=n(S.pr[d][id])+m});S.msg='Prière enregistrée : '+hm(m)+' pour '+ids.length+' frère(s).';S.sel={};S.hd='';S.hf='';S.du='';save();R()};
+window.pd=v=>{S.pdte=v||today();save();R()};
+window.up=(id,v)=>{const d=S.pdte||today();S.pr[d]=S.pr[d]||{};if(v===''||n(v)<=0)delete S.pr[d][id];else S.pr[d][id]=n(v);save()};
+const hm=m=>Math.floor(m/60)+' h '+String(m%60).padStart(2,'0');
+const pt=id=>Object.values(S.pr).reduce((t,d)=>t+n(d[id]),0);
+const pj=id=>Object.values(S.pr).filter(d=>n(d[id])>0).length;
+const bil=()=>{const L=S.fr.map(x=>({...x,m:pt(x.id),j:pj(x.id)}));const mk=a=>({nb:a.length,pr:a.filter(x=>x.m>0).length,m:a.reduce((t,x)=>t+x.m,0)});return{L,z:mk(L),A:SC.map(c=>({c,...mk(L.filter(x=>x.a==c))})).filter(x=>x.nb)}};
+window.cp=()=>{const t=rapport();const ta=document.getElementById('rt');
+ const ok=()=>{document.getElementById('cb').textContent='Copié ✓'};
+ try{navigator.clipboard.writeText(t).then(ok,()=>{ta.select();document.execCommand('copy');ok()})}catch(e){ta.select();try{document.execCommand('copy');ok()}catch(x){}}};
+window.ut=(k,v)=>{S.txt=S.txt||{};S.txt[k]=v;save();R()};
+window.al=async el=>{const f=el.files[0];if(!f)return;const d=await shrink(f);if(d){PH=PH.filter(x=>x.k!='logo');dbw('delete',1);const o={id:1,k:'logo',d};PH.push(o);dbw('put',o)}el.value='';R()};
+function doc(){
+ const e=ev(),t=tot(),b=bil(),T=S.txt||{},lg=PH.find(p=>p.k=='logo'),dt=new Date().toLocaleDateString('fr-FR',{day:'numeric',month:'long',year:'numeric'});
+ const tb=(hd,rows)=>'<table class="tb"><tr>'+hd.map(x=>'<th>'+x+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</table>';
+ const kp=a=>'<div class="kp">'+a.map(x=>'<div><b>'+x[0]+'</b>'+x[1]+'</div>').join('')+'</div>';
+ const tx=s=>esc(s).replace(/\n/g,'<br>');
+ const DC='Dans le cadre de la caravane d’implantation de nouvelles assemblées, la Zone Spirituelle d’Attiékoi (CMCI) a organisé, en décembre 2026, un programme articulé autour de la prière, de la veillée, de l’évangélisation et de l’implantation des assemblées, à commencer par celle de Cité Bénie. Le présent rapport rend compte du déroulement des activités, des résultats obtenus, de la situation financière et des perspectives.';
+ const DK='Nous rendons gloire à Dieu pour ce qui a été accompli durant cette caravane. Nous remercions les dirigeants, les équipes et tous les frères pour leur engagement dans la prière, l’évangélisation et le soutien matériel. Que le Seigneur continue de bénir l’œuvre.';
+ const SE=[];
+ SE.push(['Contexte et objectifs','<p>'+tx(T.ctx||DC)+'</p>']);
+ SE.push(['Déroulement des activités','<p>'+done()+' activité(s) réalisée(s) sur '+A.length+' prévues.</p>'+tb(['Date','Activité','Responsable','Part.','Statut et observations'],A.map(a=>{const x=S.act[a[0]]||{};return [a[1],a[2],esc(x.resp),N(x.pres),(x.done?'Réalisée':'Non réalisée')+(x.note?'. '+tx(x.note):'')]}))]);
+ const scr=SC.map(c=>{const E=S.ev.filter(x=>x.sc==c);return [c,N(sum(E,'tr')),N(sum(E,'tc')),N(sum(E,'de'))]}).filter(r=>r[1]!='0'||r[2]!='0'||r[3]!='0');
+ SE.push(['Résultats de l’évangélisation',kp([[N(e.tr),'Traités distribués'],[N(e.tc),'Personnes touchées'],[N(e.de),'Âmes gagnées']])+(S.ev.length?'<h3>Détail des sorties</h3>'+tb(['Date','Équipe','Sous-centre','Traités','Touchées','Décisions'],S.ev.map(x=>[esc(x.d),esc(x.eq),esc(x.sc),N(x.tr),N(x.tc),N(x.de)]))+'<h3>Bilan par sous-centre</h3>'+tb(['Sous-centre','Traités','Touchées','Décisions'],scr):'<p>Aucune sortie enregistrée.</p>')]);
+ const pl=b.L.filter(x=>x.m>0).sort((x,y)=>y.m-x.m);
+ SE.push(['Bilan de la prière',kp([[hm(b.z.m),'Temps total de la zone'],[b.z.pr+' / '+b.z.nb,'Frères ayant prié'],[b.z.nb?hm(Math.round(b.z.m/b.z.nb)):'0 h 00','Moyenne par frère']])+'<h3>Par assemblée</h3>'+tb(['Assemblée','Frères','Ont prié','Temps total'],b.A.map(a=>[a.c,a.nb,a.pr,hm(a.m)]))+'<h3>Par frère</h3>'+(pl.length?tb(['N°','Nom et prénoms','Assemblée','Temps','Jours'],pl.map((x,i)=>[i+1,esc(x.n),esc(x.a),hm(x.m),x.j])):'<p>Aucun temps de prière enregistré.</p>')+(b.z.nb-pl.length>0?'<p><small>'+(b.z.nb-pl.length)+' frère(s) sans temps de prière enregistré.</small></p>':'')]);
+ const dn=S.fin.filter(x=>x.t=='don'),dp=S.fin.filter(x=>x.t=='dep');
+ SE.push(['Situation financière',kp([[N(t.d),'Dons reçus (FCFA)'],[N(t.p),'Dépenses (FCFA)'],[N(t.s),'Solde (FCFA)']])+(dn.length?'<h3>Recettes</h3>'+tb(['Date','Sous-centre','Libellé','Montant (FCFA)'],dn.map(x=>[esc(x.d),esc(x.sc),esc(x.l),N(x.m)])):'')+(dp.length?'<h3>Dépenses</h3>'+tb(['Date','Sous-centre','Libellé','Montant (FCFA)'],dp.map(x=>[esc(x.d),esc(x.sc),esc(x.l),N(x.m)])):'')+'<h3>Besoins matériels</h3>'+tb(['Besoin','Objectif','Obtenu'],B.map(x=>[x[1],x[2],N(S.bes[x[0]])]))]);
+ if(T.dif)SE.push(['Difficultés rencontrées','<p>'+tx(T.dif)+'</p>']);
+ if(T.lec)SE.push(['Leçons apprises','<p>'+tx(T.lec)+'</p>']);
+ if(T.per)SE.push(['Perspectives et recommandations','<p>'+tx(T.per)+'</p>']);
+ SE.push(['Conclusion','<p>'+tx(T.con||DK)+'</p><div class="sg"><div>Le Rapporteur<i>Frère Koffi Jean Marc</i></div><div>Le Dirigeant de la Zone<i>Keuga Yawo Alain</i></div></div>']);
+ const ph=A.filter(a=>PH.some(p=>p.k==a[0]));
+ if(ph.length)SE.push(['Annexe : photos par étape',ph.map(a=>'<h3>'+a[1]+' – '+a[2]+'</h3>'+phs(a[0],1)).join('')]);
+ return '<div class="doc"><section class="cv">'+(lg?'<img class="lg" src="'+lg.d+'" alt="Logo CMCI">':'')+'<p class="o">COMMUNAUTÉ MISSIONNAIRE CHRÉTIENNE INTERNATIONALE<br>CMCI-CI · Zone Spirituelle d’Attiékoi</p><h1>RAPPORT DE LA CARAVANE D’IMPLANTATION 2026</h1><p class="o2">Décembre 2026</p><p class="o">Établi le '+dt+'</p><div class="sm"><b>Sommaire</b>'+SE.map((s,i)=>'<div>'+(i+1)+'. '+s[0]+'</div>').join('')+'</div></section>'+SE.map((s,i)=>'<h2>'+(i+1)+'. '+s[0]+'</h2>'+s[1]).join('')+'</div>';
+}
+function R(){
+ document.getElementById('n').innerHTML=TABS.map(t=>'<button class="'+(S.tab==t[0]?'on':'')+'" onclick="go(\''+t[0]+'\')"><i>'+t[1]+'</i>'+t[2]+'</button>').join('');
+ const m=document.getElementById('m'),e=ev(),t=tot();let h='';
+ if(S.tab=='home'){
+  const nx=A.find(a=>!(S.act[a[0]]||{}).done),p=Math.round(done()/A.length*100);
+  h+='<div class="c"><div class="row"><h3>Avancement du programme</h3><b>'+done()+'/'+A.length+'</b></div><div class="bar"><i style="width:'+p+'%"></i></div>'+(nx?'<small>Prochaine activité : '+nx[1]+' – '+nx[2]+'</small>':'<small>Toutes les activités sont réalisées. Gloire à Dieu !</small>')+'</div>';
+  h+='<div class="g"><div class="k"><b>'+N(e.de)+'</b><span>Âmes gagnées</span></div><div class="k"><b>'+N(e.tr)+'</b><span>Traités distribués</span></div><div class="k"><b>'+N(e.tc)+'</b><span>Personnes touchées</span></div><div class="k"><b>'+S.ev.length+'</b><span>Sorties d’évangélisation</span></div></div>';
+  h+='<div class="c" style="margin-top:10px"><h2>Finances</h2><div class="row"><span>Dons reçus</span><b>'+f(t.d)+'</b></div><div class="row"><span>Dépenses</span><b>'+f(t.p)+'</b></div><div class="row"><span>Solde</span><b style="color:var(--pr)">'+f(t.s)+'</b></div></div>';
+  const bz=bil().z;h+='<div class="c"><h2>Prière de la zone</h2><div class="row"><span>Temps total</span><b>'+hm(bz.m)+'</b></div><div class="row"><span>Frères ayant prié</span><b>'+bz.pr+' / '+bz.nb+'</b></div></div><button class="b" onclick="go(\'rap\')">Produire le rapport</button>';
+ }
+ if(S.tab=='prog'){
+  h+=A.map(a=>{const x=S.act[a[0]]||{};return '<div class="c'+(x.done?' ok':'')+'"><div class="row"><div><h3>'+a[2]+'</h3><small>'+a[1]+'</small></div><label class="ck"><input type="checkbox" '+(x.done?'checked':'')+' onchange="u(\''+a[0]+'\',\'done\',this.checked)">Fait</label></div>'+
+  '<label>'+(a[3]=='p'?'Frères ayant prié':'Participants')+'</label><input type="number" inputmode="numeric" value="'+esc(x.pres)+'" onchange="u(\''+a[0]+'\',\'pres\',this.value)">'+
+  '<label>Responsable</label><input value="'+esc(x.resp)+'" onchange="u(\''+a[0]+'\',\'resp\',this.value)">'+
+  '<label>Observations</label><textarea onchange="u(\''+a[0]+'\',\'note\',this.value)">'+esc(x.note)+'</textarea>'+phs(a[0])+'<label class="b s" style="font-weight:600">📷 Ajouter des photos<input type="file" accept="image/*" multiple hidden onchange="ap(\''+a[0]+'\',this)"></label></div>'}).join('');
+  h+='<p class="m">Les dates des 2es assemblées d’Ahoué et de Brofodoumé seront communiquées ultérieurement.</p>';
+ }
+ if(S.tab=='fr'){h+='<div class="c"><h2>Importer des membres</h2><small>Sélectionnez vos fichiers membres (.json) pour charger les noms sur ce téléphone.</small><input type="file" accept=".json,application/json" multiple onchange="im(this)"><p class="m" id="im"></p></div><div class="c"><h2>Liste des frères ('+S.fr.length+')</h2>'+(S.fr.length?S.fr.map((x,i)=>'<div class="fr"><b>'+(i+1)+'.</b><input class="fn" placeholder="Nom et prénoms" value="'+esc(x.n)+'" onchange="uf('+i+',\'n\',this.value)"><select style="width:40%" onchange="uf('+i+',\'a\',this.value)">'+SC.map(c=>'<option'+(c==x.a?' selected':'')+'>'+c+'</option>').join('')+'</select><button class="x" onclick="del(\'fr\','+i+')">'+(S.arm=='fr'+i?'Suppr. ?':'✕')+'</button></div>').join(''):'<small>Appuyez sur + pour ajouter un frère.</small>')+'</div><button class="plus" onclick="af()" aria-label="Ajouter un frère">+</button>'}
+if(S.tab=='pr'){const d=S.pdte||today(),P=S.pr[d]||{},L=S.fr.filter(x=>!S.pf||x.a==S.pf),ns=Object.keys(S.sel).length;
+ h+='<div class="c"><label>Date de la prière</label><input type="date" value="'+d+'" onchange="pd(this.value)"><h2 style="margin-top:14px">Enregistrer un temps de prière</h2><small>Cochez un ou plusieurs frères (prière seul ou ensemble), puis indiquez l’heure de début et de fin, ou la durée.</small><div class="g"><div><label>Début</label><input type="time" value="'+S.hd+'" onchange="sv(\'hd\',this.value)"></div><div><label>Fin</label><input type="time" value="'+S.hf+'" onchange="sv(\'hf\',this.value)"></div></div><label>Ou durée (minutes)</label><input type="number" inputmode="numeric" value="'+esc(S.du)+'" onchange="sv(\'du\',this.value)"><div class="row" style="margin-top:8px;justify-content:flex-start"><button class="ch" onclick="cd(30)">30 min</button><button class="ch" onclick="cd(60)">1 h</button><button class="ch" onclick="cd(120)">2 h</button></div>'+(S.msg?'<p class="m" style="color:var(--pr);font-weight:600">'+esc(S.msg)+'</p>':'')+'</div>';
+ S.msg='';
+ h+='<div class="c"><div class="row"><select style="width:52%" onchange="sv(\'pf\',this.value);R()"><option value="">Toutes les assemblées</option>'+SC.map(c=>'<option'+(c==S.pf?' selected':'')+'>'+c+'</option>').join('')+'</select><div><button class="ch" onclick="sa(1)">Tout cocher</button> <button class="ch" onclick="sa(0)">Aucun</button></div></div>'+(L.length?L.map(x=>{const i=S.fr.indexOf(x)+1;return '<div class="fr"><input type="checkbox" style="width:22px;height:22px;flex:none" '+(S.sel[x.id]?'checked':'')+' onchange="sl('+x.id+',this.checked)"><b>'+i+'.</b><span style="flex:1">'+esc(x.n||'(sans nom)')+'<br><small>'+esc(x.a)+'</small></span><input type="number" inputmode="numeric" style="width:64px" placeholder="min" value="'+esc(P[x.id])+'" onchange="up('+x.id+',this.value)"></div>'}).join(''):'<small>Ajoutez d’abord les frères dans l’onglet Frères.</small>')+'</div><p class="m">La colonne de droite montre le temps du jour de chaque frère, en minutes ; vous pouvez la corriger à la main.</p><button class="plus" style="width:auto;border-radius:26px;padding:0 20px;font-size:15px;font-weight:700" onclick="reg()">Enregistrer (<span id="sc2">'+ns+'</span>)</button>'}
+ if(S.tab=='ev'){
+  h+='<div class="c"><h2>Nouvelle sortie</h2><label>Date</label><input type="date" id="d" value="'+today()+'"><label>Équipe</label><select id="eq"><option>Matin</option><option>Après-midi</option></select><label>Sous-centre</label><select id="sc">'+so()+'</select><label>Lieu / secteur</label><input id="l"><div class="g"><div><label>Traités</label><input id="tr" type="number" inputmode="numeric"></div><div><label>Touchées</label><input id="tc" type="number" inputmode="numeric"></div></div><label>Décisions (âmes gagnées)</label><input id="de" type="number" inputmode="numeric"><button class="b" onclick="add(\'ev\')">Enregistrer la sortie</button></div>';
+  h+=S.ev.map((x,i)=>'<div class="c"><div class="row"><h3>'+esc(x.d)+' · '+esc(x.eq)+'</h3><button class="x" onclick="del(\'ev\','+i+')">'+(S.arm=='ev'+i?'Supprimer ?':'✕')+'</button></div><small>'+esc(x.sc)+(x.l?' · '+esc(x.l):'')+'</small><div>'+N(x.tr)+' traités · '+N(x.tc)+' touchées · <b>'+N(x.de)+' décisions</b></div></div>').join('');
+ }
+ if(S.tab=='fin'){
+  h+='<div class="c"><div class="t"><button class="'+(S.ft=='don'?'on':'')+'" onclick="ft(\'don\')">Don reçu</button><button class="'+(S.ft=='dep'?'on':'')+'" onclick="ft(\'dep\')">Dépense</button></div><label>Sous-centre</label><select id="sc">'+so()+'</select><label>'+(S.ft=='don'?'Donateur / libellé':'Libellé')+'</label><input id="li"><label>Montant (FCFA)</label><input id="mo" type="number" inputmode="numeric"><button class="b" onclick="add(\'fin\')">Ajouter</button></div>';
+  h+='<div class="g"><div class="k"><b>'+N(t.d)+'</b><span>Dons (FCFA)</span></div><div class="k"><b>'+N(t.p)+'</b><span>Dépenses (FCFA)</span></div></div><div class="k" style="margin:8px 0 10px"><b>'+N(t.s)+'</b><span>Solde (FCFA)</span></div>';
+  h+='<div class="c"><h2>Besoins matériels</h2>'+B.map(b=>'<div class="row" style="margin:6px 0"><span>'+b[1]+' <small>(objectif '+b[2]+')</small></span><input type="number" inputmode="numeric" style="width:80px" value="'+esc(S.bes[b[0]])+'" onchange="bs(\''+b[0]+'\',this.value)"></div>').join('')+'</div>';
+  h+=S.fin.map((x,i)=>'<div class="c"><div class="row"><div><h3>'+esc(x.l)+'</h3><small>'+esc(x.d)+' · '+(x.t=='don'?'Don':'Dépense')+(x.sc?' · '+esc(x.sc):'')+'</small></div><div><b style="color:'+(x.t=='don'?'var(--ok)':'var(--tx)')+'">'+(x.t=='don'?'+':'−')+N(x.m)+'</b><button class="x" onclick="del(\'fin\','+i+')">'+(S.arm=='fin'+i?'Supprimer ?':'✕')+'</button></div></div></div>').join('');
+ }
+ if(S.tab=='rap'){
+  const r=rapport(),T=S.txt||{},lg=PH.find(p=>p.k=='logo'),ta=(k,l)=>'<label>'+l+'</label><textarea onchange="ut(\''+k+'\',this.value)">'+esc(T[k])+'</textarea>';
+  h+='<div class="np"><div class="c"><h2>Rapport professionnel</h2><small>Le rapport ci-dessous se met à jour avec vos données. Le logo et les photos sont inclus dans le PDF.</small><button class="b s" onclick="window.print()">🖨️ Imprimer / Enregistrer en PDF</button><label class="b s" style="font-weight:600">🖼️ '+(lg?'Changer':'Ajouter')+' le logo de la CMCI<input type="file" accept="image/*" hidden onchange="al(this)"></label>'+ta('ctx','Contexte et objectifs (texte par défaut si vide)')+ta('dif','Difficultés rencontrées')+ta('lec','Leçons apprises')+ta('per','Perspectives et recommandations')+ta('con','Conclusion (texte par défaut si vide)')+'</div><textarea id="rt" style="position:absolute;left:-9999px">'+esc(r)+'</textarea><button class="b" id="cb" onclick="cp()">Copier le résumé (texte)</button><a class="b s" target="_blank" rel="noopener" href="https://wa.me/?text='+encodeURIComponent(r)+'">Envoyer le résumé sur WhatsApp</a><div class="c" style="margin-top:10px"><h2>Sauvegarde des données</h2><textarea id="bt" placeholder="Collez ici une sauvegarde pour la restaurer"></textarea><button class="b s" onclick="bk()">Copier la sauvegarde</button><button class="b s" onclick="rs()">Restaurer depuis le texte collé</button><p class="m" id="bm"></p></div><h2>Aperçu du rapport</h2></div>'+doc();
+ }
+ m.innerHTML=h}
+R();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>
